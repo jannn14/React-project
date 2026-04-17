@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f7fa;
+}
+
+/* Main Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+/* Card Style */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  margin: 8px 8px 8px 0;
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #3498db;
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  border: none;
+  background: #3498db;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Job list */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-top: 6px;
+  color: #34495e;
+}
+
+/* Candidate Card */
+.interview-card {
+  border: 1px solid #eee;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+/* Candidate Name */
+.interview-card strong {
+  color: #2c3e50;
+}
+
+/* Status text */
+.interview-card p {
+  margin: 4px 0;
+  color: #555;
+}
